@@ -75,7 +75,7 @@ export const Footer = () => {
                     <div className="flex space-x-6 mt-4 md:mt-0">
                         <Link to="/privacy" className="hover:text-white transition-colors">Политика конфиденциальности</Link>
                         <Link to="/terms" className="hover:text-white transition-colors">Условия использования</Link>
-                        <span className="text-gray-500">Разработчик: <a href="https://aibek.web.dev/" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">Aibek.dev</a></span>
+                        <span className="text-gray-500">Разработчик: <a href="https://aibek-32f39.web.app/" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">Aibek.dev</a></span>
                     </div>
                 </div>
             </div>
